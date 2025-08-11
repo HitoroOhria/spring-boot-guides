@@ -1,10 +1,11 @@
 services:
   mysql:
     image: 'mysql:9.4'
+    container_name: 'guide-mysql'
     environment:
       - 'MYSQL_DATABASE=mydatabase'
       - 'MYSQL_ROOT_PASSWORD=verysecret'
       - 'MYSQL_USER=myuser'
       - 'MYSQL_PASSWORD=secret'
     ports:
-      - '3306'
+      - '3306:3306'
