@@ -30,9 +30,9 @@ $ ./gradlew bootRun
 
  :: Spring Boot ::                (v3.5.4)
 
-2025-08-11T20:54:01.230+09:00  INFO 78148 --- [accessing-data-mysql] [           main] c.e.a.AccessingDataMysqlApplication      : Starting AccessingDataMysqlApplication using Java 21.0.2 with PID 78148 (/Users/user/ghq/github.com/HitoroOhria/spring-boot-guides/accessing-data-mysql/build/classes/java/main started by user in /Users/user/ghq/github.com/HitoroOhria/spring-boot-guides/accessing-data-mysql)
+2025-08-11T20:54:01.230+09:00  INFO 78148 --- [accessing-data-mysql] [           main] c.e.a.AccessingDataMysqlApplication      : Starting AccessingDataMysqlApplication using Java 21.0.2 with PID 78148 (/Users/user/ghq/github.com/HitoroOhria/spring-guides/accessing-data-mysql/build/classes/java/main started by user in /Users/user/ghq/github.com/HitoroOhria/spring-guides/accessing-data-mysql)
 2025-08-11T20:54:01.231+09:00  INFO 78148 --- [accessing-data-mysql] [           main] c.e.a.AccessingDataMysqlApplication      : No active profile set, falling back to 1 default profile: "default"
-2025-08-11T20:54:01.250+09:00  INFO 78148 --- [accessing-data-mysql] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file /Users/user/ghq/github.com/HitoroOhria/spring-boot-guides/accessing-data-mysql/compose.yaml
+2025-08-11T20:54:01.250+09:00  INFO 78148 --- [accessing-data-mysql] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file /Users/user/ghq/github.com/HitoroOhria/spring-guides/accessing-data-mysql/compose.yaml
 2025-08-11T20:54:01.666+09:00  INFO 78148 --- [accessing-data-mysql] [           main] .s.b.d.c.l.DockerComposeLifecycleManager : There are already Docker Compose services running, skipping startup
 2025-08-11T20:54:01.885+09:00  INFO 78148 --- [accessing-data-mysql] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
 2025-08-11T20:54:01.901+09:00  INFO 78148 --- [accessing-data-mysql] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 1 JPA repository interface.

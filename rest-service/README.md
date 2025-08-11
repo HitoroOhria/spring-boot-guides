@@ -16,7 +16,7 @@
 
  :: Spring Boot ::                (v3.5.4)
 
-2025-08-11T20:50:13.567+09:00  INFO 76347 --- [rest-service] [  restartedMain] c.e.restservice.RestServiceApplication   : Starting RestServiceApplication using Java 21.0.2 with PID 76347 (/Users/user/ghq/github.com/HitoroOhria/spring-boot-guides/rest-service/build/classes/java/main started by user in /Users/user/ghq/github.com/HitoroOhria/spring-boot-guides/rest-service)
+2025-08-11T20:50:13.567+09:00  INFO 76347 --- [rest-service] [  restartedMain] c.e.restservice.RestServiceApplication   : Starting RestServiceApplication using Java 21.0.2 with PID 76347 (/Users/user/ghq/github.com/HitoroOhria/spring-guides/rest-service/build/classes/java/main started by user in /Users/user/ghq/github.com/HitoroOhria/spring-guides/rest-service)
 2025-08-11T20:50:13.568+09:00  INFO 76347 --- [rest-service] [  restartedMain] c.e.restservice.RestServiceApplication   : No active profile set, falling back to 1 default profile: "default"
 2025-08-11T20:50:13.584+09:00  INFO 76347 --- [rest-service] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
 2025-08-11T20:50:13.584+09:00  INFO 76347 --- [rest-service] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
